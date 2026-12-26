@@ -6,6 +6,9 @@ A team picks a starter `.kle` contract (or pastes their own), runs a determinist
 
 This app was built for the AWS Amplify Your Ideas hackathon, category `#workplace-efficiency`.
 
+- Live app: https://main.d3kqu91swz8jt7.amplifyapp.com
+- Source: https://github.com/jmizzo29/kaylee-spec-studio
+
 ## What it does
 
 1. **Email sign-in** with Amplify Auth. Each person's contracts stay private to that account.
